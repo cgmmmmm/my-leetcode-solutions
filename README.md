@@ -424,7 +424,7 @@
 - `2610`. Convert an Array Into a 2D Array With Conditions
 - `3947`. Maximum Number of Items From Sale II
 
-### Hard (25 Solved)
+### Hard (26 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
 - `2528`. Maximize the Minimum Powered City ❓
 - `1611`. Minimum One Bit Operations to Make Integers Zero ❓
@@ -450,6 +450,7 @@
 - `827`. Making A Large Island
 - `3505`. Minimum Operations to Make Elements Within K Subarrays Equal ❓
 - `1606`. Find Servers That Handled Most Number of Requests
+- `1028`. Recover a Tree From Preorder Traversal
 
 ### Weekly Contest
 * WC502 (✅, ✅, ❌, ❌)
