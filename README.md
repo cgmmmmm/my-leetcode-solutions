@@ -174,7 +174,7 @@
 - `3411`. Maximum Subarray With Equal Products
 - `3360`. Stone Removal Game
 
-### Medium (248 Solved)
+### Medium (249 Solved)
 - `49`. Group Anagrams
 - `128`. Longest Consecutive Sequence
 - `347`. Top K Frequent Elements (Sorting✅, Heap(Priority Queue)❌, Bucket Sort❌, Quick Select(Partial Sort)❌, Counter's most_common()❌) ❓
@@ -424,6 +424,7 @@
 - `2610`. Convert an Array Into a 2D Array With Conditions
 - `3947`. Maximum Number of Items From Sale II
 - `1357`. Apply Discount Every n Orders
+- `1201`. Ugly Number III
 
 ### Hard (26 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
