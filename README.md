@@ -426,7 +426,7 @@
 - `1357`. Apply Discount Every n Orders
 - `1201`. Ugly Number III
 
-### Hard (26 Solved)
+### Hard (27 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
 - `2528`. Maximize the Minimum Powered City ❓
 - `1611`. Minimum One Bit Operations to Make Integers Zero ❓
@@ -453,6 +453,7 @@
 - `3505`. Minimum Operations to Make Elements Within K Subarrays Equal ❓
 - `1606`. Find Servers That Handled Most Number of Requests
 - `1028`. Recover a Tree From Preorder Traversal
+- `1402`. Reducing Dishes
 
 ### Weekly Contest
 * WC502 (✅, ✅, ❌, ❌)
