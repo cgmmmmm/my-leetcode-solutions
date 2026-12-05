@@ -1,6 +1,6 @@
 ## Solved Problems (In order)
 #### ( ✅ - Implemented solution | ❌ - Not implemented solution | ❓ - Will return | [No emoji] - Generally solved )
-### Easy (173 Solved)
+### Easy (172 Solved)
 - `704`. Binary Search
 - `217`. Contains Duplicate
 - `219`. Contains Duplicate II
@@ -76,7 +76,6 @@
 - `961`. N-Repeated Element in Size 2N Array
 - `66`. Plus One
 - `20`. Valid Parentheses
-- `67`. Add Binary
 - `1266`. Minimum Time Visiting All Points
 - `509`. Fibonacci Number
 - `121`. Best Time to Buy and Sell Stock
@@ -175,7 +174,7 @@
 - `3360`. Stone Removal Game
 - `3884`. First Matching Character From Both Ends
 
-### Medium (250 Solved)
+### Medium (251 Solved)
 - `49`. Group Anagrams
 - `128`. Longest Consecutive Sequence
 - `347`. Top K Frequent Elements (Sorting✅, Heap(Priority Queue)❌, Bucket Sort❌, Quick Select(Partial Sort)❌, Counter's most_common()❌) ❓
@@ -230,6 +229,7 @@
 - `840`. Magic Squares in Grid
 - `1975`. Maximum Matrix Sum
 - `15`. 3Sum
+- `67`. Add Binary
 - `155`. Min Stack
 - `75`. Sort Colors
 - `8`. String to Integer (atoi) **Worst problem ever, solved using regex, return when I have time** ❓
