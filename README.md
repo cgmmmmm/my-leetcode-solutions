@@ -175,7 +175,7 @@
 - `3360`. Stone Removal Game
 - `3884`. First Matching Character From Both Ends
 
-### Medium (249 Solved)
+### Medium (250 Solved)
 - `49`. Group Anagrams
 - `128`. Longest Consecutive Sequence
 - `347`. Top K Frequent Elements (Sorting✅, Heap(Priority Queue)❌, Bucket Sort❌, Quick Select(Partial Sort)❌, Counter's most_common()❌) ❓
@@ -363,7 +363,6 @@
 - `1828`. Queries on Number of Points Inside a Circle
 - `22`. Generate Parentheses
 - `1352`. Product of the Last K Numbers (Naive✅, Optimized❌)
-- `1441`. Build an Array With Stack Operations
 - `636`. Exclusive Time of Functions
 - `2904`. Shortest and Lexicographically Smallest Beautiful String
 - `739`. Daily Temperatures
@@ -426,6 +425,7 @@
 - `3947`. Maximum Number of Items From Sale II
 - `1357`. Apply Discount Every n Orders
 - `1201`. Ugly Number III
+- `3561`. Resulting String After Adjacent Removals
 
 ### Hard (28 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
