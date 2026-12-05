@@ -264,7 +264,7 @@
 - `153`. Find Minimum in Rotated Sorted Array
 - `33`. Search in Rotated Sorted Array (Suboptimal ✅, Optimal ✅)
 - `151`. Reverse Words in a String (Suboptimal ✅, Optimal ❌)
-- `1980` Find Unique Binary String
+- `1980`. Find Unique Binary String
 - `3070`. Count Submatrices with Top-Left Element and Sum Less Than k (Suboptimal ✅, Optimal ❌)
 - `2799`. Count Complete Subarrays in an Array
 - `1750`. Minimum Length of String After Deleting Similar Ends
