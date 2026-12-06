@@ -427,7 +427,7 @@
 - `1201`. Ugly Number III
 - `3561`. Resulting String After Adjacent Removals
 
-### Hard (28 Solved)
+### Hard (29 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
 - `2528`. Maximize the Minimum Powered City ❓
 - `1611`. Minimum One Bit Operations to Make Integers Zero ❓
@@ -456,6 +456,7 @@
 - `1028`. Recover a Tree From Preorder Traversal
 - `1402`. Reducing Dishes
 - `1944`. Number of Visible People in a Queue
+- `2097`. Valid Arrangement of Pairs ❓
 
 ### Weekly Contest
 * WC502 (✅, ✅, ❌, ❌)
