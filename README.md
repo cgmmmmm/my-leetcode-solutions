@@ -174,7 +174,7 @@
 - `3360`. Stone Removal Game
 - `3884`. First Matching Character From Both Ends
 
-### Medium (251 Solved)
+### Medium (252 Solved)
 - `49`. Group Anagrams
 - `128`. Longest Consecutive Sequence
 - `347`. Top K Frequent Elements (Sorting✅, Heap(Priority Queue)❌, Bucket Sort❌, Quick Select(Partial Sort)❌, Counter's most_common()❌) ❓
@@ -426,6 +426,7 @@
 - `1357`. Apply Discount Every n Orders
 - `1201`. Ugly Number III
 - `3561`. Resulting String After Adjacent Removals
+- `2086`. Minimum Number of Food Buckets to Feed the Hamsters
 
 ### Hard (29 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
