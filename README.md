@@ -174,7 +174,7 @@
 - `3360`. Stone Removal Game
 - `3884`. First Matching Character From Both Ends
 
-### Medium (255 Solved)
+### Medium (256 Solved)
 - `49`. Group Anagrams
 - `128`. Longest Consecutive Sequence
 - `347`. Top K Frequent Elements (Sorting✅, Heap(Priority Queue)❌, Bucket Sort❌, Quick Select(Partial Sort)❌, Counter's most_common()❌) ❓
@@ -430,6 +430,7 @@
 - `2256`. Minimum Average Difference
 - `2295`. Replace Elements in an Array
 - `3983`. Subsequence After One Replacement
+- `3732`. Maximum Product of Three Elements After One Replacement
 
 ### Hard (30 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
