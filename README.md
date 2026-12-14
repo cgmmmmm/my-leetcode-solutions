@@ -433,7 +433,7 @@
 - `3983`. Subsequence After One Replacement
 - `3732`. Maximum Product of Three Elements After One Replacement
 
-### Hard (30 Solved)
+### Hard (31 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
 - `2528`. Maximize the Minimum Powered City ❓
 - `1611`. Minimum One Bit Operations to Make Integers Zero ❓
@@ -464,6 +464,7 @@
 - `1944`. Number of Visible People in a Queue
 - `2097`. Valid Arrangement of Pairs ❓
 - `2301`. Match Substring After Replacement
+- `2088`. Count Fertile Pyramids in a Land ❓
 
 ### Weekly Contest
 * WC502 (✅, ✅, ❌, ❌)
