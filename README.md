@@ -1,6 +1,6 @@
 ## Solved Problems (In order)
 #### ( ✅ - Implemented solution | ❌ - Not implemented solution | ❓ - Will return | [No emoji] - Generally solved )
-### Easy (173 Solved)
+### Easy (174 Solved)
 - `704`. Binary Search
 - `217`. Contains Duplicate
 - `219`. Contains Duplicate II
@@ -174,6 +174,7 @@
 - `3360`. Stone Removal Game
 - `3884`. First Matching Character From Both Ends
 - `1844`. Replace All Digits with Characters
+- `1961`. Check If String Is a Prefix of Array
 
 ### Medium (259 Solved)
 - `49`. Group Anagrams
