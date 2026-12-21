@@ -176,7 +176,7 @@
 - `1844`. Replace All Digits with Characters
 - `1961`. Check If String Is a Prefix of Array
 
-### Medium (260 Solved)
+### Medium (261 Solved)
 - `49`. Group Anagrams
 - `128`. Longest Consecutive Sequence
 - `347`. Top K Frequent Elements (Sorting✅, Heap(Priority Queue)❌, Bucket Sort❌, Quick Select(Partial Sort)❌, Counter's most_common()❌) ❓
@@ -437,6 +437,7 @@
 - `3738`. Longest Non-Decreasing Subarray After Replacing at Most One Element
 - `3872`. Longest Arithmetic Sequence After Changing At Most One Element
 - `2104`. Sum of Subarray Ranges
+- `78`. Subsets
 
 ### Hard (32 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
