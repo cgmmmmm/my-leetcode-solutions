@@ -440,7 +440,7 @@
 - `2104`. Sum of Subarray Ranges
 - `78`. Subsets
 
-### Hard (32 Solved)
+### Hard (33 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
 - `2528`. Maximize the Minimum Powered City ❓
 - `1611`. Minimum One Bit Operations to Make Integers Zero ❓
@@ -473,6 +473,7 @@
 - `2301`. Match Substring After Replacement
 - `2088`. Count Fertile Pyramids in a Land ❓
 - `3500`. Minimum Cost to Divide Array Into Subarrays ❓ (don't know how to solve yet, will return)
+- `2262`. Total Appeal of A String (Contribution Technique)
 
 ### Weekly Contest
 * WC502 (✅, ✅, ❌, ❌)
