@@ -177,7 +177,7 @@
 - `1961`. Check If String Is a Prefix of Array
 - `3545`. Minimum Deletions for At Most K Distinct Characters
 
-### Medium (262 Solved)
+### Medium (263 Solved)
 - `49`. Group Anagrams
 - `128`. Longest Consecutive Sequence
 - `347`. Top K Frequent Elements (Sorting✅, Heap(Priority Queue)❌, Bucket Sort❌, Quick Select(Partial Sort)❌, Counter's most_common()❌) ❓
@@ -440,6 +440,7 @@
 - `2104`. Sum of Subarray Ranges
 - `78`. Subsets
 - `319`. Bulb Switcher
+- `672`. Bulb Switcher II
 
 ### Hard (33 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
