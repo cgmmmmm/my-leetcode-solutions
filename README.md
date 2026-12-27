@@ -1,6 +1,6 @@
 ## Solved Problems (In order)
 #### ( ✅ - Implemented solution | ❌ - Not implemented solution | ❓ - Will return | [No emoji] - Generally solved )
-### Easy (175 Solved)
+### Easy (176 Solved)
 - `704`. Binary Search
 - `217`. Contains Duplicate
 - `219`. Contains Duplicate II
@@ -176,6 +176,7 @@
 - `1844`. Replace All Digits with Characters
 - `1961`. Check If String Is a Prefix of Array
 - `3545`. Minimum Deletions for At Most K Distinct Characters
+- `3842`. Toggle Light Bulbs
 
 ### Medium (263 Solved)
 - `49`. Group Anagrams
