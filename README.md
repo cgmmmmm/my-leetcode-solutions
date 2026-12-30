@@ -1,6 +1,6 @@
 ## Solved Problems (In order)
 #### ( ✅ - Implemented solution | ❌ - Not implemented solution | ❓ - Will return | [No emoji] - Generally solved )
-### Easy (176 Solved)
+### Easy (177 Solved)
 - `704`. Binary Search
 - `217`. Contains Duplicate
 - `219`. Contains Duplicate II
@@ -177,6 +177,7 @@
 - `1961`. Check If String Is a Prefix of Array
 - `3545`. Minimum Deletions for At Most K Distinct Characters
 - `3842`. Toggle Light Bulbs
+- `2053`. Kth Distinct String in an Array
 
 ### Medium (263 Solved)
 - `49`. Group Anagrams
