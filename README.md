@@ -445,7 +445,7 @@
 - `319`. Bulb Switcher
 - `672`. Bulb Switcher II
 
-### Hard (34 Solved)
+### Hard (35 Solved)
 - `3321`. Find X-Sum of All K-Long Subarrays II ❓
 - `2528`. Maximize the Minimum Powered City ❓
 - `1611`. Minimum One Bit Operations to Make Integers Zero ❓
@@ -480,6 +480,7 @@
 - `3500`. Minimum Cost to Divide Array Into Subarrays 
 - `2262`. Total Appeal of A String (Contribution Technique)
 - `980`. Unique Paths III
+- `212`. Word Search II (1st problem solved in 2027 :D)
 
 ### Weekly Contest
 * WC502 (✅, ✅, ❌, ❌)
