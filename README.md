@@ -1,6 +1,6 @@
 ## Solved Problems (In order)
 #### ( ✅ - Implemented solution | ❌ - Not implemented solution | ❓ - Will return | [No emoji] - Generally solved )
-### Easy (177 Solved)
+### Easy (178 Solved)
 - `704`. Binary Search
 - `217`. Contains Duplicate
 - `219`. Contains Duplicate II
@@ -178,6 +178,7 @@
 - `3545`. Minimum Deletions for At Most K Distinct Characters
 - `3842`. Toggle Light Bulbs
 - `2053`. Kth Distinct String in an Array
+- `1791`. Find Center of Star Graph
 
 ### Medium (263 Solved)
 - `49`. Group Anagrams
